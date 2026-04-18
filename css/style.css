@@ -1,0 +1,278 @@
+
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    color: #24292e;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display:block;
+}
+
+li {
+    list-style: none;
+}
+
+.site-title {
+    line-height: 1px;
+}
+
+.site-title a {
+    display: block;
+}
+
+.wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 4%;
+}
+
+ #header {
+    max-width: 960px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 270px;
+    margin: 0 auto;
+    padding: 0 4%;
+ }
+
+ #header ul {
+    display: flex;
+    padding: 10px 0;
+ }
+
+ #header li {
+    font-size: 14px;
+    margin-left: 30px;
+ }
+
+ #header li a {
+    color: black;
+ }
+
+ #header li a:hover {
+    opacity: 0.6;
+ }
+
+ #header li img.icon {
+    width: 20px;
+ }
+
+ .sec-title {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: 65px;
+    margin-bottom: 65px;
+ }
+
+ #mainvisual {
+    margin-bottom: 80px;
+ }
+ 
+ #mainvisual img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+ }
+
+ #about ul {
+    margin-bottom: 30px;
+    padding-left: 0;
+ }
+
+ #about li:first-child {
+    margin-bottom: 30px;
+ }
+
+ .flex-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+ }
+
+ .flex-list li {
+    width: 32%;
+    margin-bottom: 20px;
+ }
+
+ .flex-list img {
+    width: 100%;
+ }
+
+ #news dl {
+    display: flex;
+    flex-wrap: wrap;
+    border-top: 1px solid #c8c8c8;
+    margin: 0;
+    padding: 0;
+ }
+
+ #news dt {
+    width: 20%;
+    border-bottom: 1px solid #c8c8c8;
+    padding: 15px 0;
+ }
+
+ #news dd {
+    width: 80%;
+    border-bottom: 1px solid #c8c8c8;
+    padding: 15px 0;
+ }
+
+ 
+
+ #contact dl {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px
+ }
+
+ #contact dt {
+    width: 15%;
+ }
+
+ #contact dd {
+    width: 85%;
+    margin-bottom: 10px;
+ }
+
+ #contact input,
+ #contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+ }
+
+ #contact textarea {
+    height: 150px;
+ }
+
+ #contact .button {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 80px;
+ }
+
+ #contact .button input {
+    width: 200px;
+    padding: 10px 40px;
+    border: 1px solid #ccc;
+    background-color: #24292e;
+    color: #fff;
+ }
+
+ #contact .button input:hover {
+    background-color: #fff;
+    color: #24292e;
+ }
+
+ #footer {
+    background-color: #24292e;
+    color: #fff;
+    text-align: center;
+    font-size: 0.5rem;
+    padding: 10px 20px;
+ }
+
+ @media screen and (max-width: 767px) {
+    .site-title {
+        margin-top: 20px;
+    }
+
+    .wrapper {
+        margin-bottom: 70px;
+    }
+
+    .sec-title {
+        margin-bottom: 40px;
+    }
+
+    #header {
+        max-width: 100%;
+        flex-direction: column;
+        height: auto;
+    }
+
+    #header ul {
+        margin-top: 10px;
+    }
+
+
+    #header li {
+        font-size: 0.8rem;
+        margin-left: 20px;
+    }
+
+    #header li:first-child {
+        margin-left: 0;
+    }
+
+
+    .flex-list {
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .flex-list li {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .flex-list img {
+        width: 100%;
+        display: block;
+    }
+
+
+
+    #works li {
+        width: 100%;
+    }
+
+    #news dl {
+        flex-direction: column;
+    }
+
+    #news dt {
+        width: 100%;
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    #news dd {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    #contact dl {
+        flex-direction: column;
+    }
+
+    #contact dt,
+    #contact dd {
+        width: 100%;
+    }
+
+
+}
